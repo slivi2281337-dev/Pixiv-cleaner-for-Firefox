@@ -1,0 +1,9 @@
+/* The marker makes removals idempotent while the node is still being detached. */
+[data-pixiv-cleaner-hidden="true"] {
+  display: none !important;
+}
+
+/* Hide only while a local AI request is actually in flight. */
+[data-pixiv-cleaner-pending="true"] {
+  visibility: hidden !important;
+}

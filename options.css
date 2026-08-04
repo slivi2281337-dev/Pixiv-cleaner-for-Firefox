@@ -1,0 +1,26 @@
+:root { color-scheme: dark; font: 16px system-ui, sans-serif; }
+body { margin: 0; background: #17191e; color: #eff2f7; }
+main { width: min(720px, calc(100% - 40px)); margin: 48px auto; }
+h1 { margin: 0 0 8px; }
+h2 { font-size: 1rem; margin: 0 0 12px; }
+p { line-height: 1.5; color: #c3cad7; }
+label { display: block; margin: 24px 0 8px; font-weight: 700; }
+textarea { box-sizing: border-box; width: 100%; padding: 12px; border: 1px solid #49505d; border-radius: 8px; background: #101216; color: inherit; font: inherit; }
+.actions { display: flex; align-items: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+button { padding: 9px 14px; border: 0; border-radius: 6px; background: #0096fa; color: white; font: inherit; cursor: pointer; }
+button + button { background: #3d4350; }
+output { color: #8ee5a4; }
+.stats { margin: 24px 0; padding: 16px; border: 1px solid #49505d; border-radius: 8px; background: #101216; }
+.stats dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 16px; }
+.stats dl div { padding: 10px; border-radius: 6px; background: #20242c; }
+.stats dt { color: #aeb8c7; font-size: .78rem; }
+.stats dd { margin: 4px 0 0; font-size: 1.35rem; font-weight: 700; }
+.stats button { background: #3d4350; }
+.tag-picker { margin: 24px 0; padding: 16px; border: 1px solid #49505d; border-radius: 8px; background: #101216; }
+.tag-picker p { margin: 0 0 10px; font-size: .9rem; }
+.picker-row { display: flex; gap: 8px; }
+.picker-row input { min-width: 0; flex: 1; padding: 9px 10px; border: 1px solid #49505d; border-radius: 6px; background: #20242c; color: inherit; font: inherit; }
+.preset-button { margin-top: 10px; background: #3d4350; }
+.tag-picker output { display: block; min-height: 1.2em; margin-top: 8px; }
+@media (max-width: 560px) { .stats dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.note { margin-top: 32px; font-size: .9rem; }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pixiv Cleaner</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <h1>Pixiv Cleaner</h1>
+      <p>По одному тегу на строку. Регистр не важен. Карточки скрываются по локальным метаданным и тегам PixAI.</p>
+      <section class="stats" aria-labelledby="stats-title">
+        <h2 id="stats-title">Статистика блокировок</h2>
+        <dl>
+          <div><dt>Всего</dt><dd id="stat-total">0</dd></div>
+          <div><dt>Теги карточек</dt><dd id="stat-metadata">0</dd></div>
+          <div><dt>PixAI</dt><dd id="stat-ai">0</dd></div>
+          <div><dt>Mute-заглушки</dt><dd id="stat-mute">0</dd></div>
+        </dl>
+        <button id="clear-stats" type="button">Сбросить статистику</button>
+      </section>
+      <section class="tag-picker" aria-labelledby="tag-picker-title">
+        <h2 id="tag-picker-title">PixAI / Danbooru-тег</h2>
+        <p>Поиск по 13 461 тегу, которые локальная модель умеет распознавать.</p>
+        <div class="picker-row">
+          <input id="known-tag" list="known-tags" placeholder="например, netorare">
+          <datalist id="known-tags"></datalist>
+          <button id="add-known-tag" type="button">Добавить</button>
+        </div>
+        <button id="add-pixai-deny-tags" class="preset-button" type="button">Добавить готовый deny-list PixAI</button>
+        <output id="tag-picker-status" aria-live="polite"></output>
+      </section>
+      <label for="tags">Скрываемые теги</label>
+      <textarea id="tags" rows="14" spellcheck="false"></textarea>
+      <div class="actions">
+        <button id="save" type="button">Сохранить</button>
+        <button id="reset" type="button">Вернуть набор по умолчанию</button>
+        <output id="status" aria-live="polite"></output>
+      </div>
+      <p class="note">PixAI работает через локальный сервис на этом компьютере. Расширение меняет только отображение в вашем браузере.</p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Pixiv Cleaner",
+  "version": "0.1.0",
+  "description": "Locally removes Pixiv cards whose visible metadata matches blocked tags.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.pixiv.net/*", "https://i.pximg.net/*", "http://127.0.0.1:8766/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.pixiv.net/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Open Pixiv Cleaner settings"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pixiv-cleaner@example.invalid",
+      "strict_min_version": "109.0"
+    }
+  }
+}
